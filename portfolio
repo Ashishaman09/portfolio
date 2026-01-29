@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashish Aman | Data Management & Finance Professional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #004b8d; /* Wells Fargo Blue inspired */
+            --secondary: #00a3e0;
+            --dark: #1a1a1a;
+            --light: #f4f7f9;
+            --accent: #ed1c24;
+            --card-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: var(--light); color: var(--dark); line-height: 1.6; }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), #002d54);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+        
+        .nav-links a { color: white; margin: 0 15px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+        
+        section { margin-bottom: 50px; }
+        
+        h2 { 
+            font-size: 1.8rem; 
+            color: var(--primary); 
+            border-left: 5px solid var(--primary); 
+            padding-left: 15px; 
+            margin-bottom: 30px;
+        }
+
+        /* Experience & Education Cards */
+        .timeline-item {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: var(--card-shadow);
+            margin-bottom: 20px;
+            transition: transform 0.2s;
+        }
+
+        .timeline-item:hover { transform: translateY(-3px); }
+
+        .meta { color: var(--secondary); font-weight: 700; font-size: 0.85rem; text-transform: uppercase; }
+        .date { float: right; color: #777; font-size: 0.9rem; }
+
+        /* Skills Grid */
+        .skills-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .skill-box { background: white; padding: 20px; border-radius: 10px; box-shadow: var(--card-shadow); }
+        .skill-tag { 
+            display: inline-block; 
+            background: #e1e8f0; 
+            padding: 5px 12px; 
+            border-radius: 4px; 
+            margin: 4px; 
+            font-size: 0.85rem; 
+            font-weight: 600;
+        }
+
+        /* Certifications Bento Grid */
+        .cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px; }
+        .cert-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 4px solid var(--secondary);
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            transition: 0.3s;
+        }
+        .cert-card:hover { background: #f0faff; }
+
+        footer { background: #002d54; color: white; padding: 40px; text-align: center; }
+        
+        .contact-btn {
+            background: var(--accent);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) { .date { float: none; display: block; margin-top: 5px; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ashish Aman</h1>
+    <p style="opacity: 0.9; margin: 10px 0 20px;">MBA (Finance & International Business) | Christ University</p>
+    <div class="nav-links">
+        <a href="https://www.linkedin.com/in/ashishaman09" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="mailto:ashishaman09@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+        <a href="tel:9591822500"><i class="fas fa-phone"></i> Contact</a>
+    </div>
+</header>
+
+<div class="container">
+    
+    <section id="experience">
+        <h2>Professional Experience</h2>
+        
+        <div class="timeline-item">
+            <span class="date">April 2025 – June 2025</span>
+            <span class="meta">Wells Fargo</span>
+            <h3>Data Management Intern, Chief Data Office</h3>
+            <ul style="margin-top: 10px; padding-left: 20px;">
+                <li>Automated data pipelines and reporting workflows using Power Automate.</li>
+                <li>Reviewed risk reporting frameworks against BCBS 239 principles for data accuracy and governance.</li>
+                <li>Developed Excel-based dashboards to track inventory lifecycle with real-time email alerts.</li>
+            </ul>
+        </div>
+
+        <div class="timeline-item">
+            <span class="date">April 2023 – February 2024</span>
+            <span class="meta">Capgemini Technology Solutions</span>
+            <h3>Analyst, Network Operations</h3>
+            <ul style="margin-top: 10px; padding-left: 20px;">
+                <li>Supported Cloud Infrastructure Services across SQL, Linux, and ServiceNow.</li>
+                <li>Ensured seamless service delivery and system reliability under critical business timelines.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Technical & Business Expertise</h2>
+        <div class="skills-container">
+            <div class="skill-box">
+                <h4 style="margin-bottom: 10px; color: var(--primary);">Technical Skills</h4>
+                <span class="skill-tag">Advanced Excel (Power Query, Pivot)</span>
+                <span class="skill-tag">Power BI</span>
+                <span class="skill-tag">SQL & MySQL</span>
+                <span class="skill-tag">Python (Data Analysis)</span>
+                <span class="skill-tag">Power Automate</span>
+            </div>
+            <div class="skill-box">
+                <h4 style="margin-bottom: 10px; color: var(--primary);">Finance & Strategy</h4>
+                <span class="skill-tag">Risk Management</span>
+                <span class="skill-tag">Financial Data Analytics</span>
+                <span class="skill-tag">Business Intelligence</span>
+                <span class="skill-tag">Process Optimization</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="certs">
+        <h2>Certifications</h2>
+        <div class="cert-grid">
+            <a href="https://www.linkedin.com/in/ashishaman09/details/certifications/" target="_blank" class="cert-card">
+                <strong>Project Management Fundamentals</strong>
+                <p style="font-size: 0.8rem; color: #666;">Singapore Institute of Management</p>
+            </a>
+            <a href="https://www.linkedin.com/in/ashishaman09/details/certifications/" target="_blank" class="cert-card">
+                <strong>Power BI for Data Analytics</strong>
+                <p style="font-size: 0.8rem; color: #666;">Codebasics</p>
+            </a>
+            <a href="https://www.linkedin.com/in/ashishaman09/details/certifications/" target="_blank" class="cert-card">
+                <strong>Leading Self Before Leading Others</strong>
+                <p style="font-size: 0.8rem; color: #666;">Singapore Institute of Management</p>
+            </a>
+            <a href="https://www.linkedin.com/in/ashishaman09/details/certifications/" target="_blank" class="cert-card">
+                <strong>Excel: Business Intelligence</strong>
+                <p style="font-size: 0.8rem; color: #666;">Codebasics</p>
+            </a>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <div class="timeline-item">
+            <span class="date">Expected May 2026</span>
+            <span class="meta">Christ University, Bangalore</span>
+            <h3>MBA, Finance and International Business</h3>
+        </div>
+        <div class="timeline-item">
+            <span class="date">May 2022</span>
+            <span class="meta">T John Institute of Technology, Bangalore</span>
+            <h3>B.E, Electronics and Communication</h3>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>Located in: DLF Westend Heights, Bangalore [cite: 2]</p>
+    <a href="https://www.linkedin.com/in/ashishaman09" class="contact-btn">Connect on LinkedIn</a>
+</footer>
+
+</body>
+</html>
